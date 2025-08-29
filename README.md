@@ -1,0 +1,1 @@
+It will include questions and quizzes that users preparing for a specific exam must solve within a specific time. It is fun and simple. Candidates answer 8-10 questions based on the selected domain, and once they answer, the app evaluates their performances. It will also show wrong and correct answers after users submit the test. 
